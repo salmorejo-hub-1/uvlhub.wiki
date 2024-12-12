@@ -1,7 +1,7 @@
 # Índice de la Wiki
 
 ## Documentos del proyecto salmorejo-hub-1
-- [Inicio](Inicio)
+- [Inicio](Home)
 - [Documento del Proyecto](Documento-del-Proyecto)
 - [Diario del Equipo](Diario-del-Equipo)
 
