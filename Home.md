@@ -40,10 +40,3 @@
 | [Jiménez Ortega, Antonio](https://github.com/antjimort) | [1-10] |
 | [Rodríguez López, Josué](https://github.com/JosueRodLop) | [1-10] |
 | [Santos Martín, Javier](https://github.com/javsanmar5) | [1-10] |
-
-## Enlaces de interés:
-* [Repositorio de código](https://github.com/salmorejo-hub-1/uvlhub) 
-* [Sistema desplegado](https://uvlhub-salmorejo-hub.onrender.com/) 
-* [Documentación oficial](https://docs.uvlhub.io/) 
-* [Documento del Proyecto](https://github.com/salmorejo-hub-1/uvlhub/tree/main/docs/Documento-del-Proyecto.md) 
-* [Diario del Equipo](https://github.com/salmorejo-hub-1/uvlhub/tree/main/docs/Diario-del-Equipo.md) 
