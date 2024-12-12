@@ -4,22 +4,21 @@
 </p>
 </div>
 
-
 <div align="center">
 
   <a href="">[![Pytest Testing Suite](https://github.com/salmorejo-hub-1/uvlhub/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/salmorejo-hub-1/uvlhub/actions/workflows/tests.yml)</a>
   <a href="">[![Commits Syntax Checker](https://github.com/salmorejo-hub-1/uvlhub/actions/workflows/commits.yml/badge.svg?branch=main)](https://github.com/salmorejo-hub-1/uvlhub/actions/workflows/commits.yml)</a>
+  <a href="">[![Python Lint](https://github.com/salmorejo-hub-1/uvlhub/actions/workflows/lint.yml/badge.svg?branch=main)](https://github.com/salmorejo-hub-1/uvlhub/actions/workflows/lint.yml)</a>
+  <a href="">[![Codacy CI](https://github.com/salmorejo-hub-1/uvlhub/actions/workflows/codacy.yml/badge.svg?branch=main)](https://github.com/salmorejo-hub-1/uvlhub/actions/workflows/codacy.yml)</a>
+
+  <a href="">![Last Commit](https://img.shields.io/github/last-commit/salmorejo-hub-1/uvlhub)</a>
+  <a href="">![Issues](https://img.shields.io/github/issues/salmorejo-hub-1/uvlhub)</a>
+  <a href="">![Pull Requests](https://img.shields.io/github/issues-pr/salmorejo-hub-1/uvlhub)</a>
+
   <a href="">[![Codacy Badge](https://app.codacy.com/project/badge/Grade/422c356d6b504286aed12b9ce30c1dbe)](https://app.codacy.com/gh/salmorejo-hub-1/uvlhub/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)</a>
   <a href="">[![Codacy Badge](https://app.codacy.com/project/badge/Coverage/422c356d6b504286aed12b9ce30c1dbe)](https://app.codacy.com/gh/salmorejo-hub-1/uvlhub/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_coverage)</a>
 
 </div>
-
-
-
-
-
-
-
 
 
 
