@@ -25,7 +25,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [Cantero Corchero, Isabel](https://github.com/isacancor) | HH | XX | YY | ZZ | II | WI-2-Generate API token
 [Fuentelsaz Rodríguez, David](https://github.com/DavidFuentelsazRodriguez) | HH | XX | YY | ZZ | II | WI-5-Advanced filtering
 [Galán Lerate, Miguel](https://github.com/Migueel0) | HH | XX | YY | ZZ | II | Fakenodo 
-[Jiménez Ortega, Antonio](https://github.com/antjimort) | HH | XX | YY | ZZ | II | WI-7-Sign-Up-Validation
+[Jiménez Ortega, Antonio](https://github.com/antjimort) | 40 | 33 | 1654 | 6 | 3 | WI-7-Sign-Up-Validation
 [Rodríguez López, Josué](https://github.com/JosueRodLop) | HH | XX | YY | ZZ | II | WI-6-Bot-Integration
 [Santos Martín, Javier](https://github.com/javsanmar5) | HH | XX | YY | ZZ | II | WI-1-Remember my password, WI-4-Rosemary CLI
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
