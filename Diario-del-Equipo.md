@@ -62,6 +62,6 @@
 | Isabel Cantero Corchero    | WI-2 - Generate API token   |                             |                          |                           |
 | David Fuentelsaz Rodríguez | WI-5 - Advanced filtering   |                             |                          |                           |
 | Miguel Galán Lerate        | WI - Fakenodo               |                             |                          |                           |
-| Antonio Jiménez Ortega     | WI-7 - Sign up validation   |              25               |             30             |      8                     |
+| Antonio Jiménez Ortega     | WI-7 - Sign up validation   |              25               |             30             |      10                     |
 | Josué Rodríguez López      | WI-6 - Bot integration      |                             |                          |                           |
 | Javier Santos Martín       | WI-1 - Remember my password |                             |                          |                           |
