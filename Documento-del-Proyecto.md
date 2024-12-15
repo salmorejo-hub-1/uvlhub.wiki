@@ -18,7 +18,7 @@
 
 
 
-## Indicadores del proyecto
+# Indicadores del proyecto
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
@@ -38,7 +38,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
   * Work Item: principal WI del que se ha hecho cargo el miembro del proyecto
 
-## Integración con otros equipos
+# Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
 * [salmorejo-hub-2](https://github.com/salmorejo-hub-2/uvlhub): breve descripción de la integración. A continuación:
 
@@ -69,7 +69,7 @@ Estas funcionalidades se han desarrollado intentando seguir buenas prácticas de
 Hemos establecido y seguido políticas de commits, ramas, pull request, issues, integración y versionado.
 
 
-## Descripción del sistema
+# Descripción del sistema
 <!-- (1.500 palabras aproximadamente)
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.-->
 
@@ -112,7 +112,7 @@ El equipo trabajó en los siguientes work items seleccionados:
 
 
 
-## Visión global del proceso de desarrollo
+# Visión global del proceso de desarrollo
 <!--(1.500 palabras aproximadamente)
 
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente.-->
@@ -176,7 +176,7 @@ Las decisiones importantes fueron registradas en actas de reuniones (disponible 
 Además, nuestro documento de políticas de salmorejo-hub, está disponible en la carpeta docs del repositorio o también puedes acceder a través de este [enlace](https://github.com/salmorejo-hub-1/uvlhub/blob/main/docs/Pol%C3%ADticas%20de%20salmorejo-hub.pdf)
 
 
-## Entorno de desarrollo
+# Entorno de desarrollo
 <!-- (800 palabras aproximadamente)
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.-->
 
@@ -372,7 +372,7 @@ La aplicación estará disponible en http://localhost:5000/.
 Para más detalles, se puede consultar la [wiki del repositorio](https://github.com/salmorejo-hub-1/uvlhub/wiki) y la [documentación oficial](https://docs.uvlhub.io/installation/manual_installation).
 
 
-## Ejercicio de propuesta de cambio
+# Ejercicio de propuesta de cambio
 <!--Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.-->
 
 **Caso práctico:** Modificar el título de la sección de la barra lateral de `Home`a `Inicio`
@@ -405,13 +405,12 @@ Para más detalles, se puede consultar la [wiki del repositorio](https://github.
 
 <!--F) CI + Despliegue-->
 17. Finalmente, otro miembro del equipo actualiza main del padre con los cambios probados y revisados de develop.
-
 18. Revisar que todo funciones correctamente y despliega los cambios. Además debe asegurarse que la aplicación funciona y que el cambio implementado se ha efectuado correctamente en la aplicación
 
 
 
 
-## Conclusiones y trabajo futuro
+# Conclusiones y trabajo futuro
 <!--Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega-->
 
 Este proyecto ha permitido al equipo adquirir experiencia en herramientas avanzadas y mejorar habilidades de trabajo colaborativo. Para el futuro, se propone:
