@@ -64,4 +64,4 @@
 | Miguel Galán Lerate        | WI - Fakenodo               |                             |                          |                           |
 | Antonio Jiménez Ortega     | WI-7 - Sign up validation   |              25               |             30             |      10                     |
 | Josué Rodríguez López      | WI-6 - Bot integration      |                             |                          |                           |
-| Javier Santos Martín       | WI-1 - Remember my password |                             |                          |                           |
+| Javier Santos Martín       | WI-1 - Remember my password, WI-4 - Rosemary CLI |      30          |    35      |     9        |
