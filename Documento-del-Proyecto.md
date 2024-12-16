@@ -23,7 +23,7 @@
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Cantero Corchero, Isabel](https://github.com/isacancor) | 40 | 42 | 1227 | 9 | 10 | WI-2-Generate API token
-[Fuentelsaz Rodríguez, David](https://github.com/DavidFuentelsazRodriguez) | 11 | 16 | 962 | 6 | 6 | WI-5-Advanced filtering
+[Fuentelsaz Rodríguez, David](https://github.com/DavidFuentelsazRodriguez) | 15 | 16 | 962 | 6 | 6 | WI-5-Advanced filtering
 [Galán Lerate, Miguel](https://github.com/Migueel0) | HH | XX | YY | ZZ | II | Fakenodo 
 [Jiménez Ortega, Antonio](https://github.com/antjimort) | 40 | 33 | 1654 | 6 | 3 | WI-7-Sign-Up-Validation
 [Rodríguez López, Josué](https://github.com/JosueRodLop) | HH | XX | YY | ZZ | II | WI-6-Bot-Integration
