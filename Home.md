@@ -38,4 +38,4 @@
 | [Galán Lerate, Miguel](https://github.com/Migueel0) | [1-10] |
 | [Jiménez Ortega, Antonio](https://github.com/antjimort) | [1-10] |
 | [Rodríguez López, Josué](https://github.com/JosueRodLop) | [1-10] |
-| [Santos Martín, Javier](https://github.com/javsanmar5) | [1-10] |
+| [Santos Martín, Javier](https://github.com/javsanmar5) | 9 |
