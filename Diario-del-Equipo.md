@@ -60,7 +60,7 @@
 | Miembros del equipo        | WI asignado                 | Tiempo estimado (horas)<br> | Tiempo trabajado (horas) | Implicación (escala 1-10) |
 | -------------------------- | --------------------------- | --------------------------- | ------------------------ | ------------------------- |
 | Isabel Cantero Corchero    | WI-2 - Generate API token   |                             |                          |                           |
-| David Fuentelsaz Rodríguez | WI-5 - Advanced filtering   |                             |                          |                           |
+| David Fuentelsaz Rodríguez | WI-5 - Advanced filtering   |            10                 |            15              |       7                    |
 | Miguel Galán Lerate        | WI - Fakenodo               |                             |                          |                           |
 | Antonio Jiménez Ortega     | WI-7 - Sign up validation   |              25               |             30             |      10                     |
 | Josué Rodríguez López      | WI-6 - Bot integration      |                             |                          |                           |
