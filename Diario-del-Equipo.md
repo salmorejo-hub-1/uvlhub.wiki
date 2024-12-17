@@ -32,7 +32,7 @@
 	* Acuerdo 2024-01-04: Se prioriza la implicación activa de los miembros durante los períodos críticos del proyecto, especialmente en días previos a entregas.
 
 ## ACTA 2024-02
-* Asistentes: Todos los miembros del grupo
+* Asistentes: Todos los miembros de salmorejo-hub-1 y de salmorejo-hub-2
 * Acuerdos tomados:
   * Acuerdo 2024-02-01: Se define una estructura estándar para los mensajes de commit, incluyendo el tipo de cambio, una descripción breve y opcionalmente una referencia a issues en GitHub. 
   * Acuerdo 2024-02-02: Se establecen tipos de commits permitidos para garantizar claridad y organización, incluyendo cambios en funcionalidades, correcciones, documentación, pruebas e integración continua. 
@@ -47,7 +47,7 @@
   * Acuerdo 2024-03-03: Se define la necesidad de mantener consistencia entre las Pull Requests y las ramas de origen, para asegurar un flujo de trabajo organizado y eficiente.
 
 ## ACTA 2024-04
-* Asistentes: Todos los miembros del grupo
+* Asistentes: Todos los miembros de salmorejo-hub-1 y de salmorejo-hub-2
 * Acuerdos tomados:
   * Acuerdo 2024-03-01: Se define una estructura estándar para las Issues, con el objetivo de garantizar claridad en su identificación y gestión.
   * Acuerdo 2024-03-02: Se acuerda utilizar un tablero kanban para organizar las tareas según su estado.
@@ -60,7 +60,7 @@
 | Miembros del equipo        | WI asignado                 | Tiempo estimado (horas)<br> | Tiempo trabajado (horas) | Implicación (escala 1-10) |
 | -------------------------- | --------------------------- | --------------------------- | ------------------------ | ------------------------- |
 | Isabel Cantero Corchero    | WI-2 - Generate API token   |              25             |             40           |       10                  |
-| David Fuentelsaz Rodríguez | WI-5 - Advanced filtering   |              10             |             15           |       7                   |
+| David Fuentelsaz Rodríguez | WI-5 - Advanced filtering   |              10             |             24           |       9                   |
 | Miguel Galán Lerate        | WI - Fakenodo               |              30             |             35           |       10                  |
 | Antonio Jiménez Ortega     | WI-7 - Sign up validation   |              25             |             30           |       10                  |
 | Josué Rodríguez López      | WI-6 - Bot integration      |              30             |             37           |       10                  |
