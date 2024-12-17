@@ -59,9 +59,9 @@
 # REGISTRO DE TIEMPOS Y TAREAS
 | Miembros del equipo        | WI asignado                 | Tiempo estimado (horas)<br> | Tiempo trabajado (horas) | Implicación (escala 1-10) |
 | -------------------------- | --------------------------- | --------------------------- | ------------------------ | ------------------------- |
-| Isabel Cantero Corchero    | WI-2 - Generate API token   |                             |                          |                           |
+| Isabel Cantero Corchero    | WI-2 - Generate API token   |              25             |             40           |       10                  |
 | David Fuentelsaz Rodríguez | WI-5 - Advanced filtering   |              10             |             15           |       7                   |
-| Miguel Galán Lerate        | WI - Fakenodo               |                             |                          |                           |
+| Miguel Galán Lerate        | WI - Fakenodo               |              30             |             35           |       10                  |
 | Antonio Jiménez Ortega     | WI-7 - Sign up validation   |              25             |             30           |       10                  |
-| Josué Rodríguez López      | WI-6 - Bot integration      |              30             |             37           |                         |
+| Josué Rodríguez López      | WI-6 - Bot integration      |              30             |             37           |       10                  |
 | Javier Santos Martín       | WI-1 - Remember my password, WI-4 - Rosemary CLI |      30          |    35      |     10        |
