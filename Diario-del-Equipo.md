@@ -62,6 +62,6 @@
 | Isabel Cantero Corchero    | WI-2 - Generate API token   |              25             |             40           |       10                  |
 | David Fuentelsaz Rodríguez | WI-5 - Advanced filtering   |              25             |             27           |       9                   |
 | Miguel Galán Lerate        | WI - Fakenodo, WI-3 - Download all datasets               |              30             |             35           |       10                  |
-| Antonio Jiménez Ortega     | WI-7 - Sign up validation   |              25             |             30           |       9                  |
+| Antonio Jiménez Ortega     | WI-7 - Sign up validation   |              25             |             30           |       8                  |
 | Josué Rodríguez López      | WI-6 - Bot integration      |              30             |             37           |       10                  |
 | Javier Santos Martín       | WI-1 - Remember my password, WI-4 - Rosemary CLI |      30          |    35      |     10        |
