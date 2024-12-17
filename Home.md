@@ -34,7 +34,7 @@
 | Miembro | Implicación |
 | ------------- | ------------- |
 | [Cantero Corchero, Isabel](https://github.com/isacancor) | 10 |
-| [Fuentelsaz Rodríguez, David](https://github.com/DavidFuentelsazRodriguez) | [1-10] |
+| [Fuentelsaz Rodríguez, David](https://github.com/DavidFuentelsazRodriguez) | 9 |
 | [Galán Lerate, Miguel](https://github.com/Migueel0) | 10 |
 | [Jiménez Ortega, Antonio](https://github.com/antjimort) | 8 |
 | [Rodríguez López, Josué](https://github.com/JosueRodLop) | 10 |
