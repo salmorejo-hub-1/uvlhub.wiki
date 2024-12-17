@@ -26,7 +26,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [Fuentelsaz Rodríguez, David](https://github.com/DavidFuentelsazRodriguez) | 15 | 16 | 962 | 6 | 6 | WI-5-Advanced filtering
 [Galán Lerate, Miguel](https://github.com/Migueel0) | HH | XX | YY | ZZ | II | Fakenodo 
 [Jiménez Ortega, Antonio](https://github.com/antjimort) | 40 | 33 | 1654 | 6 | 3 | WI-7-Sign-Up-Validation
-[Rodríguez López, Josué](https://github.com/JosueRodLop) | HH | XX | YY | ZZ | II | WI-6-Bot-Integration
+[Rodríguez López, Josué](https://github.com/JosueRodLop) | 37 | 44 | 1861 | 20 | 17 | WI-6-Bot-Integration
 [Santos Martín, Javier](https://github.com/javsanmar5) | 35 | 48 | 14463 | 24 | 9 | WI-1-Remember my password, WI-4-Rosemary CLI
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
