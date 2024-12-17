@@ -375,7 +375,7 @@ Para más detalles, se puede consultar la [wiki del repositorio](https://github.
 # Ejercicio de propuesta de cambio
 <!--Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.-->
 
-**Caso práctico:** Modificar el título de la sección de la barra lateral de `Home`a `Inicio`
+**Caso práctico:** Modificar el nombre del commando de discord token_config a token_config_on_dm
 
 <!--A) Crear issue-->
 1. Crear una tarea en la sección Issues del repositorio correspondiente.
